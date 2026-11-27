@@ -15,11 +15,3 @@ Este repositório reúne o planejamento dos testes dos módulos do **Industrial 
 O arquivo [TESTES_DE_ACEITACAO.md](./TESTES_DE_ACEITACAO.md) contém os cenários, os procedimentos e os resultados esperados para cada módulo.
 
 Os testes estão marcados inicialmente como **Não executado**. Após a execução no sistema, os resultados e as evidências devem ser registrados nesse documento.
-
-## Projeto
-
-**Industrial Control Tower**  
-**Sprint:** 2  
-**Atividade:** Realizar testes de aceitação e validação dos módulos
-
----
